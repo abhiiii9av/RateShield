@@ -15,6 +15,7 @@ dist/
 # Local config
 .env
 .env.*
+.git.bak/
 
 # IDE
 .vscode/
